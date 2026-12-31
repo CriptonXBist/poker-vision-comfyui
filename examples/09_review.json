@@ -1,0 +1,18 @@
+{
+  "decision": {
+    "route": "review",
+    "model": "local",
+    "threshold": 0.65,
+    "choice": "flop",
+    "confidence": 0.9997726082801819,
+    "scores": {
+      "flop": 0.9997726082801819,
+      "turn": 0.00020170550851617008,
+      "river": 5.7436114531128624e-08,
+      "review": 2.5711021279420376e-05
+    },
+    "reason": "Unclear card in slot 6",
+    "deal": null
+  },
+  "analysis": null
+}

@@ -1,0 +1,113 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "pv_01_flop.png"
+    },
+    "_meta": {
+      "title": "01  /  Load a table"
+    }
+  },
+  "2": {
+    "class_type": "PVDecision",
+    "inputs": {
+      "model": "local",
+      "threshold": 0.65,
+      "image": [
+        "1",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "02  /  Classify the street"
+    }
+  },
+  "3": {
+    "class_type": "PVFlop",
+    "inputs": {
+      "decision": [
+        "2",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "PV · Flop / two cards"
+    }
+  },
+  "4": {
+    "class_type": "PVTurn",
+    "inputs": {
+      "decision": [
+        "2",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "PV · Turn / one card"
+    }
+  },
+  "5": {
+    "class_type": "PVRiver",
+    "inputs": {
+      "decision": [
+        "2",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "PV · River / showdown"
+    }
+  },
+  "6": {
+    "class_type": "PVReview",
+    "inputs": {
+      "decision": [
+        "2",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "PV · Manual review"
+    }
+  },
+  "7": {
+    "class_type": "PVRoute",
+    "inputs": {
+      "decision": [
+        "2",
+        0
+      ],
+      "flop": [
+        "3",
+        0
+      ],
+      "turn": [
+        "4",
+        0
+      ],
+      "river": [
+        "5",
+        0
+      ],
+      "review": [
+        "6",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "03  /  Evaluate one branch"
+    }
+  },
+  "8": {
+    "class_type": "PVArchive",
+    "inputs": {
+      "result": [
+        "7",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "04  /  Save report + data"
+    }
+  }
+}

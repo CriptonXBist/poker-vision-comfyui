@@ -1,0 +1,850 @@
+{
+  "decision": {
+    "route": "turn",
+    "model": "local",
+    "threshold": 0.65,
+    "choice": "turn",
+    "confidence": 0.9997051358222961,
+    "scores": {
+      "flop": 6.687486893497407e-05,
+      "turn": 0.9997051358222961,
+      "river": 0.00022802763851359487,
+      "review": 2.7965655233629515e-09
+    },
+    "reason": "",
+    "deal": {
+      "hero": [
+        "Ac",
+        "Kc"
+      ],
+      "board": [
+        "2c",
+        "2d",
+        "3h",
+        "6c"
+      ],
+      "villain": [
+        "2h",
+        "6h"
+      ]
+    }
+  },
+  "analysis": {
+    "street": "turn",
+    "hero": [
+      "Ac",
+      "Kc"
+    ],
+    "board": [
+      "2c",
+      "2d",
+      "3h",
+      "6c"
+    ],
+    "villain": [
+      "2h",
+      "6h"
+    ],
+    "opponent_model": "known",
+    "current": "loss",
+    "hero_hand": "Pair",
+    "opponent_hand": "Full house",
+    "final": {
+      "total": 44,
+      "wins": 0,
+      "ties": 0,
+      "losses": 44,
+      "win": 0.0,
+      "tie": 0.0,
+      "loss": 1.0,
+      "equity": 0.0
+    },
+    "boards": 44,
+    "final_hands": {
+      "Three of a kind": 1,
+      "Two pair": 10,
+      "Pair": 24,
+      "Flush": 9
+    },
+    "probability_higher_category": 0.45454545454545453,
+    "both_cards_required": null,
+    "groups": {
+      "outs": [],
+      "dirty": [
+        "2s",
+        "3s",
+        "6s",
+        "Ks",
+        "As",
+        "Kh",
+        "Ah",
+        "3d",
+        "6d",
+        "Kd",
+        "Ad",
+        "3c",
+        "4c",
+        "5c",
+        "7c",
+        "8c",
+        "9c",
+        "Tc",
+        "Jc",
+        "Qc"
+      ],
+      "danger": [],
+      "split": [],
+      "improve": [],
+      "other": [
+        "4s",
+        "5s",
+        "7s",
+        "8s",
+        "9s",
+        "Ts",
+        "Js",
+        "Qs",
+        "4h",
+        "5h",
+        "7h",
+        "8h",
+        "9h",
+        "Th",
+        "Jh",
+        "Qh",
+        "4d",
+        "5d",
+        "7d",
+        "8d",
+        "9d",
+        "Td",
+        "Jd",
+        "Qd"
+      ]
+    },
+    "next_cards": {
+      "2s": {
+        "group": "dirty",
+        "hero": "Three of a kind",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "3s": {
+        "group": "dirty",
+        "hero": "Two pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "4s": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "5s": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "6s": {
+        "group": "dirty",
+        "hero": "Two pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "7s": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "8s": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "9s": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Ts": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Js": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Qs": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Ks": {
+        "group": "dirty",
+        "hero": "Two pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "As": {
+        "group": "dirty",
+        "hero": "Two pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "4h": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "5h": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "7h": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "8h": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "9h": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Th": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Jh": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Qh": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Kh": {
+        "group": "dirty",
+        "hero": "Two pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Ah": {
+        "group": "dirty",
+        "hero": "Two pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "3d": {
+        "group": "dirty",
+        "hero": "Two pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "4d": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "5d": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "6d": {
+        "group": "dirty",
+        "hero": "Two pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "7d": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "8d": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "9d": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Td": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Jd": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Qd": {
+        "group": "other",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Kd": {
+        "group": "dirty",
+        "hero": "Two pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Ad": {
+        "group": "dirty",
+        "hero": "Two pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "3c": {
+        "group": "dirty",
+        "hero": "Flush",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "4c": {
+        "group": "dirty",
+        "hero": "Flush",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "5c": {
+        "group": "dirty",
+        "hero": "Flush",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "7c": {
+        "group": "dirty",
+        "hero": "Flush",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "8c": {
+        "group": "dirty",
+        "hero": "Flush",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "9c": {
+        "group": "dirty",
+        "hero": "Flush",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Tc": {
+        "group": "dirty",
+        "hero": "Flush",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Jc": {
+        "group": "dirty",
+        "hero": "Flush",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Qc": {
+        "group": "dirty",
+        "hero": "Flush",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      }
+    },
+    "next_probabilities": {
+      "outs": 0.0,
+      "dirty": 0.45454545454545453,
+      "danger": 0.0,
+      "split": 0.0,
+      "improve": 0.0,
+      "other": 0.5454545454545454
+    },
+    "history": [
+      {
+        "street": "flop",
+        "equity": 0.03585858585858586
+      },
+      {
+        "street": "turn",
+        "equity": 0.0
+      }
+    ]
+  }
+}

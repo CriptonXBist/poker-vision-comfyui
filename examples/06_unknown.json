@@ -1,0 +1,892 @@
+{
+  "decision": {
+    "route": "flop",
+    "model": "local",
+    "threshold": 0.65,
+    "choice": "flop",
+    "confidence": 0.9997574687004089,
+    "scores": {
+      "flop": 0.9997574687004089,
+      "turn": 0.0002153312525479123,
+      "river": 6.062344937163289e-08,
+      "review": 2.705826439502093e-05
+    },
+    "reason": "",
+    "deal": {
+      "hero": [
+        "8s",
+        "7s"
+      ],
+      "board": [
+        "9s",
+        "6s",
+        "Qd"
+      ],
+      "villain": []
+    }
+  },
+  "analysis": {
+    "street": "flop",
+    "hero": [
+      "8s",
+      "7s"
+    ],
+    "board": [
+      "9s",
+      "6s",
+      "Qd"
+    ],
+    "villain": [],
+    "opponent_model": "uniform",
+    "current": "unknown",
+    "hero_hand": "High card",
+    "opponent_hand": null,
+    "final": {
+      "total": 1070190,
+      "wins": 679509,
+      "ties": 31032,
+      "losses": 359649,
+      "win": 0.6349423934067783,
+      "tie": 0.028996720208561096,
+      "loss": 0.3360608863846607,
+      "equity": 0.6494407535110588
+    },
+    "boards": 1081,
+    "final_hands": {
+      "Flush": 287,
+      "Straight flush": 91,
+      "High card": 135,
+      "Straight": 207,
+      "Pair": 270,
+      "Two pair": 78,
+      "Three of a kind": 13
+    },
+    "probability_higher_category": 0.8751156336725254,
+    "both_cards_required": 0.10083256244218317,
+    "groups": {
+      "outs": [],
+      "dirty": [],
+      "danger": [],
+      "split": [],
+      "improve": [
+        "2s",
+        "3s",
+        "4s",
+        "5s",
+        "Ts",
+        "Js",
+        "Qs",
+        "Ks",
+        "As",
+        "5h",
+        "6h",
+        "7h",
+        "8h",
+        "9h",
+        "Th",
+        "Qh",
+        "5d",
+        "6d",
+        "7d",
+        "8d",
+        "9d",
+        "Td",
+        "5c",
+        "6c",
+        "7c",
+        "8c",
+        "9c",
+        "Tc",
+        "Qc"
+      ],
+      "other": [
+        "2h",
+        "3h",
+        "4h",
+        "Jh",
+        "Kh",
+        "Ah",
+        "2d",
+        "3d",
+        "4d",
+        "Jd",
+        "Kd",
+        "Ad",
+        "2c",
+        "3c",
+        "4c",
+        "Jc",
+        "Kc",
+        "Ac"
+      ]
+    },
+    "next_cards": {
+      "2s": {
+        "group": "improve",
+        "hero": "Flush",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 43152,
+          "ties": 0,
+          "losses": 2388,
+          "win": 0.9475625823451911,
+          "tie": 0.0,
+          "loss": 0.05243741765480896,
+          "equity": 0.9475625823451911
+        }
+      },
+      "3s": {
+        "group": "improve",
+        "hero": "Flush",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 43152,
+          "ties": 0,
+          "losses": 2388,
+          "win": 0.9475625823451911,
+          "tie": 0.0,
+          "loss": 0.05243741765480896,
+          "equity": 0.9475625823451911
+        }
+      },
+      "4s": {
+        "group": "improve",
+        "hero": "Flush",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 43152,
+          "ties": 0,
+          "losses": 2388,
+          "win": 0.9475625823451911,
+          "tie": 0.0,
+          "loss": 0.05243741765480896,
+          "equity": 0.9475625823451911
+        }
+      },
+      "5s": {
+        "group": "improve",
+        "hero": "Straight flush",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 45540,
+          "ties": 0,
+          "losses": 0,
+          "win": 1.0,
+          "tie": 0.0,
+          "loss": 0.0,
+          "equity": 1.0
+        }
+      },
+      "Ts": {
+        "group": "improve",
+        "hero": "Straight flush",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 45537,
+          "ties": 0,
+          "losses": 3,
+          "win": 0.9999341238471673,
+          "tie": 0.0,
+          "loss": 6.587615283267457e-05,
+          "equity": 0.9999341238471673
+        }
+      },
+      "Js": {
+        "group": "improve",
+        "hero": "Flush",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 43470,
+          "ties": 0,
+          "losses": 2070,
+          "win": 0.9545454545454546,
+          "tie": 0.0,
+          "loss": 0.045454545454545456,
+          "equity": 0.9545454545454546
+        }
+      },
+      "Qs": {
+        "group": "improve",
+        "hero": "Flush",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 41102,
+          "ties": 0,
+          "losses": 4438,
+          "win": 0.9025472112428634,
+          "tie": 0.0,
+          "loss": 0.09745278875713659,
+          "equity": 0.9025472112428634
+        }
+      },
+      "Ks": {
+        "group": "improve",
+        "hero": "Flush",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 43470,
+          "ties": 0,
+          "losses": 2070,
+          "win": 0.9545454545454546,
+          "tie": 0.0,
+          "loss": 0.045454545454545456,
+          "equity": 0.9545454545454546
+        }
+      },
+      "As": {
+        "group": "improve",
+        "hero": "Flush",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 43471,
+          "ties": 0,
+          "losses": 2069,
+          "win": 0.9545674132630655,
+          "tie": 0.0,
+          "loss": 0.045432586736934566,
+          "equity": 0.9545674132630655
+        }
+      },
+      "2h": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20586,
+          "ties": 495,
+          "losses": 24459,
+          "win": 0.4520421607378129,
+          "tie": 0.010869565217391304,
+          "loss": 0.5370882740447958,
+          "equity": 0.45747694334650857
+        }
+      },
+      "3h": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20502,
+          "ties": 495,
+          "losses": 24543,
+          "win": 0.45019762845849803,
+          "tie": 0.010869565217391304,
+          "loss": 0.5389328063241107,
+          "equity": 0.45563241106719365
+        }
+      },
+      "4h": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20502,
+          "ties": 495,
+          "losses": 24543,
+          "win": 0.45019762845849803,
+          "tie": 0.010869565217391304,
+          "loss": 0.5389328063241107,
+          "equity": 0.45563241106719365
+        }
+      },
+      "5h": {
+        "group": "improve",
+        "hero": "Straight",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 43752,
+          "ties": 981,
+          "losses": 807,
+          "win": 0.960737812911726,
+          "tie": 0.021541501976284586,
+          "loss": 0.01772068511198946,
+          "equity": 0.9715085638998683
+        }
+      },
+      "6h": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 18021,
+          "ties": 4695,
+          "losses": 22824,
+          "win": 0.3957180500658761,
+          "tie": 0.10309617918313571,
+          "loss": 0.5011857707509881,
+          "equity": 0.447266139657444
+        }
+      },
+      "7h": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 32385,
+          "ties": 1578,
+          "losses": 11577,
+          "win": 0.711133069828722,
+          "tie": 0.03465085638998682,
+          "loss": 0.2542160737812912,
+          "equity": 0.7284584980237154
+        }
+      },
+      "8h": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 31457,
+          "ties": 1578,
+          "losses": 12505,
+          "win": 0.6907553798858147,
+          "tie": 0.03465085638998682,
+          "loss": 0.2745937637241985,
+          "equity": 0.7080808080808081
+        }
+      },
+      "9h": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 21015,
+          "ties": 2511,
+          "losses": 22014,
+          "win": 0.4614624505928854,
+          "tie": 0.05513833992094862,
+          "loss": 0.483399209486166,
+          "equity": 0.4890316205533597
+        }
+      },
+      "Th": {
+        "group": "improve",
+        "hero": "Straight",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 41450,
+          "ties": 1305,
+          "losses": 2785,
+          "win": 0.9101888449714537,
+          "tie": 0.02865612648221344,
+          "loss": 0.061155028546332896,
+          "equity": 0.9245169082125604
+        }
+      },
+      "Jh": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 19326,
+          "ties": 2031,
+          "losses": 24183,
+          "win": 0.42437417654808957,
+          "tie": 0.04459815546772068,
+          "loss": 0.5310276679841898,
+          "equity": 0.4466732542819499
+        }
+      },
+      "Qh": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20931,
+          "ties": 1851,
+          "losses": 22758,
+          "win": 0.45961791831357046,
+          "tie": 0.04064558629776021,
+          "loss": 0.4997364953886693,
+          "equity": 0.4799407114624506
+        }
+      },
+      "Kh": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 19962,
+          "ties": 1707,
+          "losses": 23871,
+          "win": 0.4383399209486166,
+          "tie": 0.037483530961791835,
+          "loss": 0.5241765480895916,
+          "equity": 0.4570816864295125
+        }
+      },
+      "Ah": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20484,
+          "ties": 1707,
+          "losses": 23349,
+          "win": 0.449802371541502,
+          "tie": 0.037483530961791835,
+          "loss": 0.5127140974967062,
+          "equity": 0.4685441370223979
+        }
+      },
+      "2d": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20383,
+          "ties": 483,
+          "losses": 24674,
+          "win": 0.44758454106280193,
+          "tie": 0.010606060606060607,
+          "loss": 0.5418093983311375,
+          "equity": 0.45288757136583224
+        }
+      },
+      "3d": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20301,
+          "ties": 483,
+          "losses": 24756,
+          "win": 0.4457839262187088,
+          "tie": 0.010606060606060607,
+          "loss": 0.5436100131752306,
+          "equity": 0.45108695652173914
+        }
+      },
+      "4d": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20301,
+          "ties": 483,
+          "losses": 24756,
+          "win": 0.4457839262187088,
+          "tie": 0.010606060606060607,
+          "loss": 0.5436100131752306,
+          "equity": 0.45108695652173914
+        }
+      },
+      "5d": {
+        "group": "improve",
+        "hero": "Straight",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 43290,
+          "ties": 956,
+          "losses": 1294,
+          "win": 0.950592885375494,
+          "tie": 0.020992534036012298,
+          "loss": 0.02841458058849363,
+          "equity": 0.9610891523935002
+        }
+      },
+      "6d": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 17850,
+          "ties": 4608,
+          "losses": 23082,
+          "win": 0.3919631093544137,
+          "tie": 0.10118577075098814,
+          "loss": 0.5068511198945982,
+          "equity": 0.44255599472990775
+        }
+      },
+      "7d": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 32010,
+          "ties": 1562,
+          "losses": 11968,
+          "win": 0.7028985507246377,
+          "tie": 0.03429951690821256,
+          "loss": 0.26280193236714977,
+          "equity": 0.720048309178744
+        }
+      },
+      "8d": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 31100,
+          "ties": 1562,
+          "losses": 12878,
+          "win": 0.6829161176987264,
+          "tie": 0.03429951690821256,
+          "loss": 0.28278436539306107,
+          "equity": 0.7000658761528327
+        }
+      },
+      "9d": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20787,
+          "ties": 2463,
+          "losses": 22290,
+          "win": 0.4564558629776021,
+          "tie": 0.05408432147562582,
+          "loss": 0.4894598155467721,
+          "equity": 0.483498023715415
+        }
+      },
+      "Td": {
+        "group": "improve",
+        "hero": "Straight",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 41030,
+          "ties": 1273,
+          "losses": 3237,
+          "win": 0.9009661835748792,
+          "tie": 0.02795344751866491,
+          "loss": 0.07108036890645586,
+          "equity": 0.9149429073342117
+        }
+      },
+      "Jd": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 19139,
+          "ties": 1989,
+          "losses": 24412,
+          "win": 0.4202678963548529,
+          "tie": 0.04367588932806324,
+          "loss": 0.5360562143170838,
+          "equity": 0.4421058410188845
+        }
+      },
+      "Kd": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 19761,
+          "ties": 1672,
+          "losses": 24107,
+          "win": 0.4339262187088274,
+          "tie": 0.03671497584541063,
+          "loss": 0.529358805445762,
+          "equity": 0.4522837066315327
+        }
+      },
+      "Ad": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20274,
+          "ties": 1672,
+          "losses": 23594,
+          "win": 0.44519104084321476,
+          "tie": 0.03671497584541063,
+          "loss": 0.5180939833113746,
+          "equity": 0.46354852876592006
+        }
+      },
+      "2c": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20586,
+          "ties": 495,
+          "losses": 24459,
+          "win": 0.4520421607378129,
+          "tie": 0.010869565217391304,
+          "loss": 0.5370882740447958,
+          "equity": 0.45747694334650857
+        }
+      },
+      "3c": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20502,
+          "ties": 495,
+          "losses": 24543,
+          "win": 0.45019762845849803,
+          "tie": 0.010869565217391304,
+          "loss": 0.5389328063241107,
+          "equity": 0.45563241106719365
+        }
+      },
+      "4c": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20502,
+          "ties": 495,
+          "losses": 24543,
+          "win": 0.45019762845849803,
+          "tie": 0.010869565217391304,
+          "loss": 0.5389328063241107,
+          "equity": 0.45563241106719365
+        }
+      },
+      "5c": {
+        "group": "improve",
+        "hero": "Straight",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 43752,
+          "ties": 981,
+          "losses": 807,
+          "win": 0.960737812911726,
+          "tie": 0.021541501976284586,
+          "loss": 0.01772068511198946,
+          "equity": 0.9715085638998683
+        }
+      },
+      "6c": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 18021,
+          "ties": 4695,
+          "losses": 22824,
+          "win": 0.3957180500658761,
+          "tie": 0.10309617918313571,
+          "loss": 0.5011857707509881,
+          "equity": 0.447266139657444
+        }
+      },
+      "7c": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 32385,
+          "ties": 1578,
+          "losses": 11577,
+          "win": 0.711133069828722,
+          "tie": 0.03465085638998682,
+          "loss": 0.2542160737812912,
+          "equity": 0.7284584980237154
+        }
+      },
+      "8c": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 31457,
+          "ties": 1578,
+          "losses": 12505,
+          "win": 0.6907553798858147,
+          "tie": 0.03465085638998682,
+          "loss": 0.2745937637241985,
+          "equity": 0.7080808080808081
+        }
+      },
+      "9c": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 21015,
+          "ties": 2511,
+          "losses": 22014,
+          "win": 0.4614624505928854,
+          "tie": 0.05513833992094862,
+          "loss": 0.483399209486166,
+          "equity": 0.4890316205533597
+        }
+      },
+      "Tc": {
+        "group": "improve",
+        "hero": "Straight",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 41450,
+          "ties": 1305,
+          "losses": 2785,
+          "win": 0.9101888449714537,
+          "tie": 0.02865612648221344,
+          "loss": 0.061155028546332896,
+          "equity": 0.9245169082125604
+        }
+      },
+      "Jc": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 19326,
+          "ties": 2031,
+          "losses": 24183,
+          "win": 0.42437417654808957,
+          "tie": 0.04459815546772068,
+          "loss": 0.5310276679841898,
+          "equity": 0.4466732542819499
+        }
+      },
+      "Qc": {
+        "group": "improve",
+        "hero": "Pair",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20931,
+          "ties": 1851,
+          "losses": 22758,
+          "win": 0.45961791831357046,
+          "tie": 0.04064558629776021,
+          "loss": 0.4997364953886693,
+          "equity": 0.4799407114624506
+        }
+      },
+      "Kc": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 19962,
+          "ties": 1707,
+          "losses": 23871,
+          "win": 0.4383399209486166,
+          "tie": 0.037483530961791835,
+          "loss": 0.5241765480895916,
+          "equity": 0.4570816864295125
+        }
+      },
+      "Ac": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": null,
+        "current": "unknown",
+        "final": {
+          "total": 45540,
+          "wins": 20484,
+          "ties": 1707,
+          "losses": 23349,
+          "win": 0.449802371541502,
+          "tie": 0.037483530961791835,
+          "loss": 0.5127140974967062,
+          "equity": 0.4685441370223979
+        }
+      }
+    },
+    "next_probabilities": {
+      "outs": 0.0,
+      "dirty": 0.0,
+      "danger": 0.0,
+      "split": 0.0,
+      "improve": 0.6170212765957447,
+      "other": 0.3829787234042553
+    },
+    "history": [
+      {
+        "street": "flop",
+        "equity": 0.6494407535110588
+      }
+    ]
+  }
+}

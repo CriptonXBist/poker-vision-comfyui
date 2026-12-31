@@ -1,0 +1,95 @@
+{
+  "decision": {
+    "route": "river",
+    "model": "local",
+    "threshold": 0.65,
+    "choice": "river",
+    "confidence": 0.9999538660049438,
+    "scores": {
+      "flop": 4.766916639198371e-09,
+      "turn": 4.608395101968199e-05,
+      "river": 0.9999538660049438,
+      "review": 4.705910685077979e-13
+    },
+    "reason": "",
+    "deal": {
+      "hero": [
+        "As",
+        "2h"
+      ],
+      "board": [
+        "Td",
+        "Jd",
+        "Qc",
+        "Ks",
+        "Ah"
+      ],
+      "villain": [
+        "3h",
+        "4h"
+      ]
+    }
+  },
+  "analysis": {
+    "street": "river",
+    "hero": [
+      "As",
+      "2h"
+    ],
+    "board": [
+      "Td",
+      "Jd",
+      "Qc",
+      "Ks",
+      "Ah"
+    ],
+    "villain": [
+      "3h",
+      "4h"
+    ],
+    "opponent_model": "known",
+    "current": "tie",
+    "hero_hand": "Straight",
+    "opponent_hand": "Straight",
+    "final": {
+      "total": 1,
+      "wins": 0,
+      "ties": 1,
+      "losses": 0,
+      "win": 0.0,
+      "tie": 1.0,
+      "loss": 0.0,
+      "equity": 0.5
+    },
+    "boards": 1,
+    "final_hands": {
+      "Straight": 1
+    },
+    "probability_higher_category": 0.0,
+    "both_cards_required": null,
+    "groups": {
+      "outs": [],
+      "dirty": [],
+      "danger": [],
+      "split": [],
+      "improve": [],
+      "other": []
+    },
+    "next_cards": {},
+    "next_probabilities": {},
+    "history": [
+      {
+        "street": "flop",
+        "equity": 0.7767676767676768
+      },
+      {
+        "street": "turn",
+        "equity": 0.9659090909090909
+      },
+      {
+        "street": "river",
+        "equity": 0.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,865 @@
+{
+  "decision": {
+    "route": "flop",
+    "model": "local",
+    "threshold": 0.65,
+    "choice": "flop",
+    "confidence": 0.9997574687004089,
+    "scores": {
+      "flop": 0.9997574687004089,
+      "turn": 0.0002153312525479123,
+      "river": 6.062344937163289e-08,
+      "review": 2.705826439502093e-05
+    },
+    "reason": "",
+    "deal": {
+      "hero": [
+        "8s",
+        "7s"
+      ],
+      "board": [
+        "9s",
+        "6s",
+        "Qd"
+      ],
+      "villain": [
+        "Qh",
+        "Qc"
+      ]
+    }
+  },
+  "analysis": {
+    "street": "flop",
+    "hero": [
+      "8s",
+      "7s"
+    ],
+    "board": [
+      "9s",
+      "6s",
+      "Qd"
+    ],
+    "villain": [
+      "Qh",
+      "Qc"
+    ],
+    "opponent_model": "known",
+    "current": "loss",
+    "hero_hand": "High card",
+    "opponent_hand": "Three of a kind",
+    "final": {
+      "total": 990,
+      "wins": 417,
+      "ties": 0,
+      "losses": 573,
+      "win": 0.4212121212121212,
+      "tie": 0.0,
+      "loss": 0.5787878787878787,
+      "equity": 0.4212121212121212
+    },
+    "boards": 990,
+    "final_hands": {
+      "Flush": 273,
+      "Straight flush": 87,
+      "High card": 135,
+      "Straight": 195,
+      "Pair": 234,
+      "Two pair": 54,
+      "Three of a kind": 12
+    },
+    "probability_higher_category": 0.8636363636363636,
+    "both_cards_required": 0.08484848484848485,
+    "groups": {
+      "outs": [
+        "2s",
+        "3s",
+        "4s",
+        "5s",
+        "Ts",
+        "Js",
+        "Ks",
+        "As",
+        "5h",
+        "Th",
+        "5d",
+        "Td",
+        "5c",
+        "Tc"
+      ],
+      "dirty": [
+        "Qs",
+        "6h",
+        "7h",
+        "8h",
+        "9h",
+        "6d",
+        "7d",
+        "8d",
+        "9d",
+        "6c",
+        "7c",
+        "8c",
+        "9c"
+      ],
+      "danger": [],
+      "split": [],
+      "improve": [],
+      "other": [
+        "2h",
+        "3h",
+        "4h",
+        "Jh",
+        "Kh",
+        "Ah",
+        "2d",
+        "3d",
+        "4d",
+        "Jd",
+        "Kd",
+        "Ad",
+        "2c",
+        "3c",
+        "4c",
+        "Jc",
+        "Kc",
+        "Ac"
+      ]
+    },
+    "next_cards": {
+      "2s": {
+        "group": "outs",
+        "hero": "Flush",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 34,
+          "ties": 0,
+          "losses": 10,
+          "win": 0.7727272727272727,
+          "tie": 0.0,
+          "loss": 0.22727272727272727,
+          "equity": 0.7727272727272727
+        }
+      },
+      "3s": {
+        "group": "outs",
+        "hero": "Flush",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 34,
+          "ties": 0,
+          "losses": 10,
+          "win": 0.7727272727272727,
+          "tie": 0.0,
+          "loss": 0.22727272727272727,
+          "equity": 0.7727272727272727
+        }
+      },
+      "4s": {
+        "group": "outs",
+        "hero": "Flush",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 34,
+          "ties": 0,
+          "losses": 10,
+          "win": 0.7727272727272727,
+          "tie": 0.0,
+          "loss": 0.22727272727272727,
+          "equity": 0.7727272727272727
+        }
+      },
+      "5s": {
+        "group": "outs",
+        "hero": "Straight flush",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 44,
+          "ties": 0,
+          "losses": 0,
+          "win": 1.0,
+          "tie": 0.0,
+          "loss": 0.0,
+          "equity": 1.0
+        }
+      },
+      "Ts": {
+        "group": "outs",
+        "hero": "Straight flush",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 44,
+          "ties": 0,
+          "losses": 0,
+          "win": 1.0,
+          "tie": 0.0,
+          "loss": 0.0,
+          "equity": 1.0
+        }
+      },
+      "Js": {
+        "group": "outs",
+        "hero": "Flush",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 34,
+          "ties": 0,
+          "losses": 10,
+          "win": 0.7727272727272727,
+          "tie": 0.0,
+          "loss": 0.22727272727272727,
+          "equity": 0.7727272727272727
+        }
+      },
+      "Qs": {
+        "group": "dirty",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 2,
+          "ties": 0,
+          "losses": 42,
+          "win": 0.045454545454545456,
+          "tie": 0.0,
+          "loss": 0.9545454545454546,
+          "equity": 0.045454545454545456
+        }
+      },
+      "Ks": {
+        "group": "outs",
+        "hero": "Flush",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 34,
+          "ties": 0,
+          "losses": 10,
+          "win": 0.7727272727272727,
+          "tie": 0.0,
+          "loss": 0.22727272727272727,
+          "equity": 0.7727272727272727
+        }
+      },
+      "As": {
+        "group": "outs",
+        "hero": "Flush",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 34,
+          "ties": 0,
+          "losses": 10,
+          "win": 0.7727272727272727,
+          "tie": 0.0,
+          "loss": 0.22727272727272727,
+          "equity": 0.7727272727272727
+        }
+      },
+      "2h": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "3h": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "4h": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "5h": {
+        "group": "outs",
+        "hero": "Straight",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 35,
+          "ties": 0,
+          "losses": 9,
+          "win": 0.7954545454545454,
+          "tie": 0.0,
+          "loss": 0.20454545454545456,
+          "equity": 0.7954545454545454
+        }
+      },
+      "6h": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 2,
+          "ties": 0,
+          "losses": 42,
+          "win": 0.045454545454545456,
+          "tie": 0.0,
+          "loss": 0.9545454545454546,
+          "equity": 0.045454545454545456
+        }
+      },
+      "7h": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 14,
+          "ties": 0,
+          "losses": 30,
+          "win": 0.3181818181818182,
+          "tie": 0.0,
+          "loss": 0.6818181818181818,
+          "equity": 0.3181818181818182
+        }
+      },
+      "8h": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 14,
+          "ties": 0,
+          "losses": 30,
+          "win": 0.3181818181818182,
+          "tie": 0.0,
+          "loss": 0.6818181818181818,
+          "equity": 0.3181818181818182
+        }
+      },
+      "9h": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 2,
+          "ties": 0,
+          "losses": 42,
+          "win": 0.045454545454545456,
+          "tie": 0.0,
+          "loss": 0.9545454545454546,
+          "equity": 0.045454545454545456
+        }
+      },
+      "Th": {
+        "group": "outs",
+        "hero": "Straight",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 35,
+          "ties": 0,
+          "losses": 9,
+          "win": 0.7954545454545454,
+          "tie": 0.0,
+          "loss": 0.20454545454545456,
+          "equity": 0.7954545454545454
+        }
+      },
+      "Jh": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "Kh": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "Ah": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "2d": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "3d": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "4d": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "5d": {
+        "group": "outs",
+        "hero": "Straight",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 35,
+          "ties": 0,
+          "losses": 9,
+          "win": 0.7954545454545454,
+          "tie": 0.0,
+          "loss": 0.20454545454545456,
+          "equity": 0.7954545454545454
+        }
+      },
+      "6d": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 2,
+          "ties": 0,
+          "losses": 42,
+          "win": 0.045454545454545456,
+          "tie": 0.0,
+          "loss": 0.9545454545454546,
+          "equity": 0.045454545454545456
+        }
+      },
+      "7d": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 14,
+          "ties": 0,
+          "losses": 30,
+          "win": 0.3181818181818182,
+          "tie": 0.0,
+          "loss": 0.6818181818181818,
+          "equity": 0.3181818181818182
+        }
+      },
+      "8d": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 14,
+          "ties": 0,
+          "losses": 30,
+          "win": 0.3181818181818182,
+          "tie": 0.0,
+          "loss": 0.6818181818181818,
+          "equity": 0.3181818181818182
+        }
+      },
+      "9d": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 2,
+          "ties": 0,
+          "losses": 42,
+          "win": 0.045454545454545456,
+          "tie": 0.0,
+          "loss": 0.9545454545454546,
+          "equity": 0.045454545454545456
+        }
+      },
+      "Td": {
+        "group": "outs",
+        "hero": "Straight",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 35,
+          "ties": 0,
+          "losses": 9,
+          "win": 0.7954545454545454,
+          "tie": 0.0,
+          "loss": 0.20454545454545456,
+          "equity": 0.7954545454545454
+        }
+      },
+      "Jd": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "Kd": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "Ad": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "2c": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "3c": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "4c": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "5c": {
+        "group": "outs",
+        "hero": "Straight",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 35,
+          "ties": 0,
+          "losses": 9,
+          "win": 0.7954545454545454,
+          "tie": 0.0,
+          "loss": 0.20454545454545456,
+          "equity": 0.7954545454545454
+        }
+      },
+      "6c": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 2,
+          "ties": 0,
+          "losses": 42,
+          "win": 0.045454545454545456,
+          "tie": 0.0,
+          "loss": 0.9545454545454546,
+          "equity": 0.045454545454545456
+        }
+      },
+      "7c": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 14,
+          "ties": 0,
+          "losses": 30,
+          "win": 0.3181818181818182,
+          "tie": 0.0,
+          "loss": 0.6818181818181818,
+          "equity": 0.3181818181818182
+        }
+      },
+      "8c": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 14,
+          "ties": 0,
+          "losses": 30,
+          "win": 0.3181818181818182,
+          "tie": 0.0,
+          "loss": 0.6818181818181818,
+          "equity": 0.3181818181818182
+        }
+      },
+      "9c": {
+        "group": "dirty",
+        "hero": "Pair",
+        "opponent": "Full house",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 2,
+          "ties": 0,
+          "losses": 42,
+          "win": 0.045454545454545456,
+          "tie": 0.0,
+          "loss": 0.9545454545454546,
+          "equity": 0.045454545454545456
+        }
+      },
+      "Tc": {
+        "group": "outs",
+        "hero": "Straight",
+        "opponent": "Three of a kind",
+        "current": "win",
+        "final": {
+          "total": 44,
+          "wins": 35,
+          "ties": 0,
+          "losses": 9,
+          "win": 0.7954545454545454,
+          "tie": 0.0,
+          "loss": 0.20454545454545456,
+          "equity": 0.7954545454545454
+        }
+      },
+      "Jc": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "Kc": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      },
+      "Ac": {
+        "group": "other",
+        "hero": "High card",
+        "opponent": "Three of a kind",
+        "current": "loss",
+        "final": {
+          "total": 44,
+          "wins": 13,
+          "ties": 0,
+          "losses": 31,
+          "win": 0.29545454545454547,
+          "tie": 0.0,
+          "loss": 0.7045454545454546,
+          "equity": 0.29545454545454547
+        }
+      }
+    },
+    "next_probabilities": {
+      "outs": 0.3111111111111111,
+      "dirty": 0.28888888888888886,
+      "danger": 0.0,
+      "split": 0.0,
+      "improve": 0.0,
+      "other": 0.4
+    },
+    "history": [
+      {
+        "street": "flop",
+        "equity": 0.4212121212121212
+      }
+    ]
+  }
+}

@@ -1,0 +1,848 @@
+{
+  "decision": {
+    "route": "turn",
+    "model": "local",
+    "threshold": 0.65,
+    "choice": "turn",
+    "confidence": 0.9996297359466553,
+    "scores": {
+      "flop": 0.00012718085781671107,
+      "turn": 0.9996297359466553,
+      "river": 0.00024307648709509522,
+      "review": 3.585872054101085e-09
+    },
+    "reason": "",
+    "deal": {
+      "hero": [
+        "8s",
+        "7s"
+      ],
+      "board": [
+        "9s",
+        "6s",
+        "Qd",
+        "Qs"
+      ],
+      "villain": [
+        "Qh",
+        "Qc"
+      ]
+    }
+  },
+  "analysis": {
+    "street": "turn",
+    "hero": [
+      "8s",
+      "7s"
+    ],
+    "board": [
+      "9s",
+      "6s",
+      "Qd",
+      "Qs"
+    ],
+    "villain": [
+      "Qh",
+      "Qc"
+    ],
+    "opponent_model": "known",
+    "current": "loss",
+    "hero_hand": "Flush",
+    "opponent_hand": "Quads",
+    "final": {
+      "total": 44,
+      "wins": 2,
+      "ties": 0,
+      "losses": 42,
+      "win": 0.045454545454545456,
+      "tie": 0.0,
+      "loss": 0.9545454545454546,
+      "equity": 0.045454545454545456
+    },
+    "boards": 44,
+    "final_hands": {
+      "Flush": 42,
+      "Straight flush": 2
+    },
+    "probability_higher_category": 0.045454545454545456,
+    "both_cards_required": null,
+    "groups": {
+      "outs": [
+        "5s",
+        "Ts"
+      ],
+      "dirty": [],
+      "danger": [],
+      "split": [],
+      "improve": [],
+      "other": [
+        "2s",
+        "3s",
+        "4s",
+        "Js",
+        "Ks",
+        "As",
+        "2h",
+        "3h",
+        "4h",
+        "5h",
+        "6h",
+        "7h",
+        "8h",
+        "9h",
+        "Th",
+        "Jh",
+        "Kh",
+        "Ah",
+        "2d",
+        "3d",
+        "4d",
+        "5d",
+        "6d",
+        "7d",
+        "8d",
+        "9d",
+        "Td",
+        "Jd",
+        "Kd",
+        "Ad",
+        "2c",
+        "3c",
+        "4c",
+        "5c",
+        "6c",
+        "7c",
+        "8c",
+        "9c",
+        "Tc",
+        "Jc",
+        "Kc",
+        "Ac"
+      ]
+    },
+    "next_cards": {
+      "2s": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "3s": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "4s": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "5s": {
+        "group": "outs",
+        "hero": "Straight flush",
+        "opponent": "Quads",
+        "current": "win",
+        "final": {
+          "total": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "win": 1.0,
+          "tie": 0.0,
+          "loss": 0.0,
+          "equity": 1.0
+        }
+      },
+      "Ts": {
+        "group": "outs",
+        "hero": "Straight flush",
+        "opponent": "Quads",
+        "current": "win",
+        "final": {
+          "total": 1,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0,
+          "win": 1.0,
+          "tie": 0.0,
+          "loss": 0.0,
+          "equity": 1.0
+        }
+      },
+      "Js": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Ks": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "As": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "2h": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "3h": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "4h": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "5h": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "6h": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "7h": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "8h": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "9h": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Th": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Jh": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Kh": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Ah": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "2d": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "3d": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "4d": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "5d": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "6d": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "7d": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "8d": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "9d": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Td": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Jd": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Kd": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Ad": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "2c": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "3c": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "4c": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "5c": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "6c": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "7c": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "8c": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "9c": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Tc": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Jc": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Kc": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      },
+      "Ac": {
+        "group": "other",
+        "hero": "Flush",
+        "opponent": "Quads",
+        "current": "loss",
+        "final": {
+          "total": 1,
+          "wins": 0,
+          "ties": 0,
+          "losses": 1,
+          "win": 0.0,
+          "tie": 0.0,
+          "loss": 1.0,
+          "equity": 0.0
+        }
+      }
+    },
+    "next_probabilities": {
+      "outs": 0.045454545454545456,
+      "dirty": 0.0,
+      "danger": 0.0,
+      "split": 0.0,
+      "improve": 0.0,
+      "other": 0.9545454545454546
+    },
+    "history": [
+      {
+        "street": "flop",
+        "equity": 0.4212121212121212
+      },
+      {
+        "street": "turn",
+        "equity": 0.045454545454545456
+      }
+    ]
+  }
+}

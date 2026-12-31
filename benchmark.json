@@ -1,0 +1,47 @@
+{
+  "five_card_histogram": {
+    "High card": 1302540,
+    "Pair": 1098240,
+    "Two pair": 123552,
+    "Three of a kind": 54912,
+    "Straight": 10200,
+    "Flush": 5108,
+    "Full house": 3744,
+    "Quads": 624,
+    "Straight flush": 40
+  },
+  "test_seed": 713,
+  "samples": 400,
+  "correct_route_and_cards": 400,
+  "decisions_after_validation": {
+    "flop": {
+      "flop": 100
+    },
+    "turn": {
+      "turn": 100
+    },
+    "river": {
+      "river": 100
+    },
+    "review": {
+      "review": 100
+    }
+  },
+  "classifier_before_validation": {
+    "flop": {
+      "flop": 100
+    },
+    "turn": {
+      "turn": 100
+    },
+    "river": {
+      "river": 100
+    },
+    "review": {
+      "flop": 34,
+      "turn": 33,
+      "river": 33
+    }
+  },
+  "mistakes": []
+}

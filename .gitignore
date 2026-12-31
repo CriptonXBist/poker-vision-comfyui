@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Poker Vision local artifacts
+/output/
+/generated/
+/PokerResults*
+*.safetensors
+*.ckpt
+*.zip
+.DS_Store
+Thumbs.db
+/example.png
