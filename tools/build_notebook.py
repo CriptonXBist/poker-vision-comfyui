@@ -171,5 +171,5 @@ if download:
 ''')
 notebook={'nbformat':4,'nbformat_minor':4,'metadata':{'kernelspec':{'name':'python3','display_name':'Python 3','language':'python'},'colab':{'name':'PokerVision_Colab.ipynb'}},'cells':cells}
 s=json.dumps(notebook,ensure_ascii=False,indent=1)
-(p/'PokerVision_Colab.ipynb').write_text(s,encoding='utf-8')
+(p/'PokerVision_Colab.ipynb').write_text(s,encoding='utf-8',newline='\n')
 print('Notebook ready',len(s))
