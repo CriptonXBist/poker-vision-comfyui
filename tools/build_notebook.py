@@ -153,21 +153,57 @@ if not use_d3:
         assert report_data['analysis']['final']==res['analysis']['final']
     print('Маршрут и результат ComfyUI совпали с проверкой в Python.')
 ''')
-md("""### Дополнительно
-Редактор открывается только при поддержке прокси текущей средой Colab. В меню Workflows выберите папку PokerVision. Граф 01 позволяет ввести карты текстом, 02 читает изображение, 03 использует D3 Lite. Для экспорта файлов отметьте download. В PokerResults.zip проверьте checks_local.csv и четыре пары PNG и JSON. Скриншот графа можно сделать в редакторе после открытия графа 02 и нажатия Run.""")
-add('''#@title Ссылка на редактор и скачивание результатов
+md("""### Сохранение результатов
+Запустите ячейку 7 до завершения сеанса. Она проверяет таблицу и пары PNG/JSON, затем создаёт архив. Для автоматического скачивания отметьте download. Можно забрать файл вручную с панели «Файлы» по напечатанному пути. Редактор открывается отдельно в ячейке 8.""")
+add('''#@title 7. Проверить и скачать результаты
 download = False #@param {type:"boolean"}
-try:
-    from google.colab import output, files
-    from IPython.display import HTML
-    import html
-    address=output.eval_js(f'google.colab.kernel.proxyPort({port})')
-    display(HTML('<a target="_blank" rel="noopener" href="'+html.escape(address,quote=True)+'">Открыть ComfyUI</a>'))
-except Exception as exc:
-    print('Прокси редактора недоступен. Результаты остаются в папке output.',str(exc))
+import csv, shutil
+from comfy_check import CASES, verify
+run_dir=comfy/'output'/'PokerVision'
+csv_file=run_dir/'checks_local.csv'
+if not csv_file.is_file():
+    raise FileNotFoundError('Нет checks_local.csv. Проверьте, завершилась ли ячейка 5.')
+with csv_file.open(encoding='utf-8-sig',newline='') as stream:
+    rows=list(csv.DictReader(stream))
+expected={case[1]:case for case in CASES}
+if len(rows)!=len(expected) or {r['expected'] for r in rows}!=set(expected):
+    raise ValueError('Нужно четыре разных контрольных маршрута. Повторите ячейку 5.')
+for row in rows:
+    img=run_dir/row['file']
+    with Image.open(img) as saved:
+        saved.verify()
+    data=json.loads(img.with_suffix('.json').read_text('utf-8'))
+    case=expected[row['expected']]
+    if verify(data,case,'local')!=row['status'] or row['route']!=case[1]:
+        raise ValueError('Несовпадение результата с таблицей для '+img.name)
+    print(row['status'],row['route'],img.name)
+archive_path=shutil.make_archive(str(root/'PokerResults'),'zip',run_dir)
+print('Архив готов:',archive_path)
 if download:
     from google.colab import files
-    files.download(shutil.make_archive(str(root/'PokerResults'),'zip',comfy/'output'/'PokerVision'))
+    files.download(archive_path)
+''')
+md("""### Редактор ComfyUI в блокноте
+Ячейка 8 нужна только для просмотра графа. В редакторе откройте Workflows → PokerVision → 02_Load_image и нажмите Run. При ограничениях браузера или прокси окно может остаться пустым. Архив из ячейки 7 и выполненные расчёты от него не зависят. Если процесс остановился, повторите ячейки 5–6, затем 8.""")
+add('''#@title 8. Открыть редактор внутри Colab
+from urllib.request import urlopen
+def show_editor(port):
+    try:
+        with urlopen(f'http://127.0.0.1:{port}/',timeout=6) as reply:
+            if reply.headers.get_content_type()!='text/html':
+                print('Сервер отвечает, но не вернул HTML редактора. Проверьте журнал ячейки 5.')
+                return
+    except OSError as exc:
+        print('Редактор по локальному адресу недоступен.',exc)
+        print('Если сеанс активен, проверьте вывод ячейки 5. Архив можно сохранить отдельно в ячейке 7.')
+        return
+    from google.colab import output
+    print('Сервер вернул страницу редактора. Если видна ошибка прокси, используйте отчёты из ячейки 7.')
+    output.serve_kernel_port_as_iframe(port, height=820)
+if 'port' in globals():
+    show_editor(port)
+else:
+    print('В этом сеансе ещё не запущен сервер. Выполните ячейки 1–6.')
 ''')
 notebook={'nbformat':4,'nbformat_minor':4,'metadata':{'kernelspec':{'name':'python3','display_name':'Python 3','language':'python'},'colab':{'name':'PokerVision_Colab.ipynb'}},'cells':cells}
 s=json.dumps(notebook,ensure_ascii=False,indent=1)
